@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Odinakachukwu Okafor | Portfolio</title>
+  <link rel="icon" type="image/webp" href="assets/odinaka-logo.webp">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,6 +25,65 @@
       <div class="hero-actions">
         <a href="projects.html" class="btn btn-primary">View projects</a>
         <a href="writing.html" class="btn">Read my writing</a>
+      </div>
+    </section>
+    <section class="section showcase-section" aria-labelledby="showcase-title">
+      <div class="section-head">
+        <div>
+          <h2 id="showcase-title">Worlds I love exploring</h2>
+          <p class="showcase-intro">Space, science fiction, and the places that spark new ideas.</p>
+        </div>
+      </div>
+      <div class="carousel" role="region" aria-roledescription="carousel" aria-label="Space and game worlds">
+        <div class="carousel-viewport">
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 8" data-carousel-slide>
+            <img src="assets/carousel/pia23900.webp" alt="A lone explorer looks out across a vivid orange alien landscape" fetchpriority="high">
+            <figcaption>Into the unknown</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/29029204028-5e7e48a2a2-c.webp" alt="An astronaut works outside the International Space Station" loading="lazy">
+            <figcaption>Working beyond Earth</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/astro-selfie.webp" alt="An astronaut in a spacesuit with a large moon and Earth in the background" loading="lazy">
+            <figcaption>A view from orbit</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/hi_1.jpg" alt="A pair of rovers crossing a red rocky alien landscape" loading="lazy">
+            <figcaption>Rovers on a distant world</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/hi_2.jpg" alt="A small astronaut explores a bright, futuristic space station" loading="lazy">
+            <figcaption>Exploring a space station</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="6 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/hi_3.jpg" alt="An astronaut and rover explore an orange desert beneath a purple sky" loading="lazy">
+            <figcaption>Across the Martian desert</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="7 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/hi_4.jpg" alt="A small robot walks through a futuristic laboratory" loading="lazy">
+            <figcaption>Robots in the future</figcaption>
+          </figure>
+          <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="8 of 8" data-carousel-slide hidden>
+            <img src="assets/carousel/hi_5.jpg" alt="A giant robot under construction in a science-fiction workshop" loading="lazy">
+            <figcaption>Building what comes next</figcaption>
+          </figure>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Previous slide">&larr;</button>
+          <div class="carousel-indicators" role="group" aria-label="Choose a slide">
+            <button type="button" data-carousel-indicator="0" aria-label="Show slide 1" aria-current="true"></button>
+            <button type="button" data-carousel-indicator="1" aria-label="Show slide 2"></button>
+            <button type="button" data-carousel-indicator="2" aria-label="Show slide 3"></button>
+            <button type="button" data-carousel-indicator="3" aria-label="Show slide 4"></button>
+            <button type="button" data-carousel-indicator="4" aria-label="Show slide 5"></button>
+            <button type="button" data-carousel-indicator="5" aria-label="Show slide 6"></button>
+            <button type="button" data-carousel-indicator="6" aria-label="Show slide 7"></button>
+            <button type="button" data-carousel-indicator="7" aria-label="Show slide 8"></button>
+          </div>
+          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Next slide">&rarr;</button>
+          <button class="carousel-toggle" type="button" data-carousel-toggle aria-label="Pause slideshow">Pause</button>
+        </div>
       </div>
     </section>
     <section class="section">
@@ -51,5 +111,6 @@
     <p class="footer-copy">&copy; 2026 Odinakachukwu Okafor</p>
   </footer>
   <script src="script.js"></script>
+  <script src="carousel.js"></script>
 </body>
 </html>
